@@ -73,3 +73,11 @@ node tools/stability-smoke.mjs chord-flow
 
 - Beta 階段產品專屬音樂文案為中英雙語（`en` + `zh-TW`）；其他 16 語系暫時回退英文，轉正前一次補齊並通過 5 角色黑盒假人驗貨（Persona QA）。
 - 本機已完成驗收、登記 `catalog.local` 與釋放專案鎖；下一步交由「GH 發布員」單線完成 GitHub 建倉、推送 `main`、啟用 Pages、線上驗收與投遞 `directory-queue`。
+
+## GitHub 發布紀錄（GH 發布員）
+- **發布時間**：2026-12-26T16:41:52.046Z
+- **GitHub 儲存庫**：https://github.com/peterkuo/chord-flow（Public，分支 `main`）
+- **Pages 來源**：`main` 根目錄（`/`）
+- **正式網址**：https://peterkuo.github.io/chord-flow/
+- **發布版號**：v001
+- **公關佇列**：已透過 `publish-app.mjs chord-flow --sync --queue` 投遞至 `webApps` 待合批收錄。
