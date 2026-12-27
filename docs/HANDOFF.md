@@ -81,3 +81,10 @@ node tools/stability-smoke.mjs chord-flow
 - **正式網址**：https://peterkuo.github.io/chord-flow/
 - **發布版號**：v001
 - **公關佇列**：已透過 `publish-app.mjs chord-flow --sync --queue` 投遞至 `webApps` 待合批收錄。
+
+## Wave 2 修繕紀錄（v002，2026-12-27）
+- 補齊 R105 `[hidden] { display: none !important; }` 與 `#toast:not(:popover-open) { display: none; }`。
+- 將 `#language` 語言選單移入 `#helpDialog` 頂端（R100/R127），修正手機端 `.topbar` 折行，維持單行。
+- 補齊 R110 `#moreApps` 回主頁連結與全 18 語系 `viewMoreApps`（同步放行於 `tools/history.mjs` 與 `tools/verify.mjs` 離線檢查白名單）。
+- 手機端 `.step-btn`、`preset-pill`、`.seg-btn`、`.tiny-toggle`、`.root-btn`、`.qual-btn`、`.inv-btn`、`.beat-btn`、`#bassSelect` 觸控高度統一提升至 ≥ 44px。
+- 驗收：`tools/prepare-preview.mjs`（v002＋`offline.html`）、`tools/verify.mjs`（19/19 PASS）、`stability-lint.mjs chord-flow`（0 error / 0 warn）、`stability-smoke.mjs chord-flow`（8/8 gates PASS）。

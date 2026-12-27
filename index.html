@@ -36,7 +36,6 @@
         </span>
       </div>
       <div class="top-actions">
-        <select id="language" aria-label="Language"></select>
         <button id="help" class="icon-btn" type="button" aria-label="Help" aria-haspopup="dialog">?</button>
       </div>
     </header>
@@ -221,6 +220,10 @@
       <h2 id="guide" data-text="help">Help</h2>
       <button id="close" type="submit" aria-label="Close">×</button>
     </form>
+    <div class="help-lang-row">
+      <label for="language" data-text="language">Language</label>
+      <select id="language" aria-label="Language"></select>
+    </div>
     <p class="help-intro" data-ui="helpIntro">Build chord progressions with diatonic scale suggestions, borrowed chords, secondary dominants, smooth voice-led Web Audio playback, chord charts, and standard MIDI export. Everything runs locally in your browser with no account or paywall.</p>
     <!-- web:install -->
     <button id="update" type="button" data-text="checkUpdate" hidden>Check for updates and install</button>
@@ -246,6 +249,7 @@
     <footer>
       <p data-text="author"></p>
       <div class="footer-links">
+        <a id="moreApps" href="https://peterkuo.github.io/webApps/" target="_blank" rel="noopener noreferrer" data-text="viewMoreApps">View more apps by TaiOne ↗</a>
         <a id="feedback" href="https://peterkuo.github.io/webApps/feedback/?app=chord-flow&amp;lang=en" target="_blank" rel="noopener noreferrer" data-text="feedback">Report issue / suggestion / wish</a>
         <a href="./LICENSE" dir="ltr">© 2026 TaiOne · MIT License</a>
       </div>

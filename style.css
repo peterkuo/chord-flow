@@ -32,6 +32,7 @@
 }
 
 * { box-sizing: border-box; }
+[hidden] { display: none !important; }
 
 body {
   margin: 0;
@@ -629,6 +630,25 @@ dialog::backdrop { background: #262d2952; }
 }
 .dialog-head h2 { font-size: 1.15rem; }
 .dialog-head button { min-width: 44px; min-height: 44px; font-size: 1.3rem; padding: 0; background: var(--surface-alt); }
+.help-lang-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 10px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--line);
+}
+.help-lang-row label {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--muted);
+}
+.help-lang-row #language {
+  flex: 1 1 auto;
+  min-width: 0;
+  max-width: 14rem;
+}
 .help-intro { font-size: 0.94rem; color: var(--muted); }
 .chart-box {
   background: var(--bg);
@@ -735,6 +755,7 @@ pre { white-space: pre-wrap; overflow-wrap: anywhere; }
   opacity: 0;
   transition: opacity 0.18s ease;
 }
+#toast:not(:popover-open) { display: none; }
 #toast:popover-open, #toast.show { opacity: 1; }
 
 /* Responsive */
@@ -745,8 +766,15 @@ pre { white-space: pre-wrap; overflow-wrap: anywhere; }
 @media (max-width: 640px) {
   body { padding-inline: max(10px, env(safe-area-inset-right)); }
   .panel { padding: 11px; }
-  .topbar { gap: 8px; }
-  #language { min-width: 6.4rem; max-width: 8.6rem; font-size: 0.86rem; }
+  .topbar { gap: 8px; flex-wrap: nowrap; }
+  .brand-row { flex-wrap: nowrap; gap: 6px; overflow: hidden; }
+  .brand-row strong { font-size: 1.05rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; overflow-wrap: normal; }
+  .meta-line { flex-shrink: 0; white-space: nowrap; font-size: 0.76rem; gap: 4px; }
+  .author-credit { font-size: 0.76rem; }
+  .top-actions { flex-shrink: 0; }
+  .step-btn { min-width: 44px; min-height: 44px; }
+  .preset-pill, .seg-btn, .tiny-toggle { min-height: 44px; }
+  .root-btn, .qual-btn, .inv-btn, .beat-btn, #bassSelect { min-height: 44px; }
   .transport-bar { flex-direction: column; align-items: stretch; }
   .transport-primary { justify-content: space-between; }
   #bpmRange { width: 64px; }
